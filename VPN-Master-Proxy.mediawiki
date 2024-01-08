@@ -5,6 +5,8 @@
 | numberApps = 2
 | vpntype = layer2, layer3, 
 | keywords = 
+| domain_registrar = Amazon
+| vpn_server_ip_owner = Zenlayer, Alibaba Cloud Computing (Beijing) Co. Ltd.
 }}
 
 == Notes ==
@@ -17,11 +19,12 @@
 
 == Business Relationships ==
 
+VPN Master Proxy's IP space is allocated from Amazon's IP space. 
 Miami FL, Zenlayer, Inc
 Whois: i3.zenecn.net
 Alibaba Cloud Computing (Beijing) Co. Ltd.
 Zenlayer
-Joe Zhu
+=== Joe Zhu === 
 CEO
 Work
 Member of PTC Advisory Council
@@ -37,7 +40,11 @@ David Xie
 == Social Media == 
 
 == Network Operation == 
+
 == Server == 
+
+Free VPN IP = 128.1.190.11
+Owner = 
 
 == Client == 
 Libstrongswan.so
