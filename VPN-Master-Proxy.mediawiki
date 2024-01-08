@@ -2,6 +2,8 @@
 | name = VPN Master Proxy
 | photo = <!-- vpnmasterproxy-logo.png -->
 | developer = LEMON CLOVE PTE. LIMITED
+| numberApps = 2
+| vpntype = layer2, layer3, 
 | keywords = 
 }}
 
@@ -15,15 +17,6 @@
 
 == Business Relationships ==
 
-At least 2
-What is the name of the VPN(s)
-VPN Master proxy
-What type(s) of VPN connections does it support?
-Contains shared objects for IPSec and Layer 3 VPNs
-Libstrongswan.so
-Libopenvpn.so
-IP
-With VPN : 128.1.190.11
 Miami FL, Zenlayer, Inc
 Whois: i3.zenecn.net
 Alibaba Cloud Computing (Beijing) Co. Ltd.
@@ -39,3 +32,15 @@ Education
 Donghua University
 Harvard University
 David Xie
+
+
+== Social Media == 
+
+== Network Operation == 
+== Server == 
+
+== Client == 
+Libstrongswan.so
+Libopenvpn.so
+
+Free IP: 128.1.190.11
