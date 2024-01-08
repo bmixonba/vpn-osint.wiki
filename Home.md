@@ -1,1 +1,1 @@
-Welcome to the vpn-osint wiki!
+Welcome to the vpn-osint wiki! The goal of this project is to bring greater transparency to VPN users about ``who'' their VPN providers really are. Much work on transparency with VPNs is with respect to their privacy policy and the 
