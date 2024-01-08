@@ -3,4 +3,8 @@
 [[Transparency Scoring]]
 
 [[VPNs]]
-[[VPN Proxy Master]]
+  [[VPN Proxy Master]]
+
+[[Developers]]
+
+[[People]]
