@@ -1,6 +1,6 @@
 {{VPN info
 | name = VPN Master Proxy
-| photo = <!-- vpnmasterproxy-logo.png -->
+| photo = File:https://github.com/bmixonba/vpn-osint/blob/main/doc/VPNMasterProxy/imgs/vpnmasterproxy-logo.png
 | developer = LEMON CLOVE PTE. LIMITED
 | numberApps = 2
 | vpntype = layer2, layer3, 
@@ -30,6 +30,7 @@
 <!-- [[Link Text|nameofwikipage]]. -->
 [[Logo|https://github.com/bmixonba/vpn-osint/blob/main/doc/VPNMasterProxy/imgs/vpnmasterproxy-logo.png]]
 
+File:https://github.com/bmixonba/vpn-osint/blob/main/doc/VPNMasterProxy/imgs/vpnmasterproxy-logo.png
 TDomain registrar, Amazon
 vpn_server_ip_owner = Zenlayer, Alibaba Cloud Computing (Beijing) Co. Ltd.
 google_play = True
