@@ -96,4 +96,76 @@ less repressive region, they will likely be required to collect specific informa
 local laws. I will identify the VPN server locations as stated in their server list. I will factor in how
 the company handles data and provide details about how their policy differs across
 infrastructure geographies, which should be provided in the privacy policy or similar
-documentation
+documentation.
+
+=== (S)ocial Media & Marketing Transparency ==== 
+
+Social Media & Marketing Transparency considers factors such as whether the VPN has
+a social media footprint (e.g., on Twitter, Reddit, telegram, facebook, instagram, Mastodon, irc,
+slack, discord and other social platforms), the size of their social network, how they market their
+product, such as through website ads, social media campaigns, through influencer
+advertisements, whether they provide localized materials for specific languages, and work with
+local actors to promote Internet freedom. Applications with at least one social media account will
+score high in this factor, whereas ones with none will score low. Social media interaction
+indicates the developer/organization engages with the community which is a sign of
+transparency. [[Mullvad]], [[Psiphon]], [[TunnelBear]], and [[Lantern]] for example have at least a Twitter
+presence and score high, whereas the apps in Table 1 do not and receive a low score.
+Marketing identification will be challenging because specific VPNs may only market to smaller
+communities or influencers that I may not be able to identify. I will attempt to identify as much
+
+=== (D)eveloper Transparency ===
+
+Considers factors such as whether the app has a git repository,
+whether the project is open source, what parts of the project are open source, code
+documentation, and whether they provide security audit information. Projects with a public code
+repository and that are open source will receive a high score because they have demonstrably
+transparent development practices, while the lack of them indicates the opposite and hence a
+lower score. Developer Transparency will factor in client code and configuration, server code
+and configuration, code comments. Verifying that the code is present and runs as expected is
+likely a manual process as is reviewing code comments, which developers are notoriously bad
+at maintaining. The five low scoring and five high scoring apps will additionally include manual
+and dynamic client analysis such as consistency between the stated privacy policy, information
+listed in the AndroidManifest.xml file, and how that information is used in the app and
+transmitted, whether the app is repackaged and/or has compromising additions, and other
+analyses related to how Android implements its VPN service permission on Linux.
+
+=== (N)etwork Operations Transparency ===
+
+Network Operations Transparency considers factors such as WHOIS information,
+whether they use DNSSEC, Registrant Organization in the associated WHOIS record, emails
+and person of contact. This category is more informational than contributing to the overall score,
+but in some instances, such as Mullvad, there is additional information suggesting Mullvad
+operates transparently. Also, many developers either redact information for privacy or the
+WHOIS records point to a CDN such as CloudFlare. For the five low scoring and five high score
+apps, more technical information about the transport layer security may be derived from
+CryptoSluice output which could assess whether the application leaks sensitive client
+information. Apps with large volumes of invariant content would receive a lower score while
+those without would score high. Finally, analysis of the servers, such as whether they are
+susceptible to Port Shadowing or similar attacks as performed in the analysis phase will be
+included in this Transparency Factor. Apps that are susceptible to such attacks will score low
+and this would have a high impact on their score whereas lack of such attacks would contribute
+to a higher score. While the manual analysis portion of the score is more security focused as
+opposed to business, organizational, or developer transparency, such violations are relevant in
+the sense that there is an assumption that VPN products protect users and information leaks
+indicate a lack of transparency.
+
+=== (M)iscellaneous Information ===
+
+Miscellaneous Information considers other information that is not directly related to any
+of the other factors. For example, [[Mullvad]] has an onion service and lists a PGP key on their
+website. This information suggests that [[Mullvad]] cares about security and transparency in
+general.
+
+Members of my support team and I will focus on a technical-heavy and comprehensive report
+detailing methodologies for data collection, app selection, analysis, scoring. I will use this as the
+basis for generating non-technical reports used for outreach and advocacy by working with the
+Usability Lab to tailor the output towards those audiences. I have also attached a mockup
+report based on preliminary analysis of high and low scoring VPN apps that depicts the
+envisioned reporting output for non-technical stakeholders. The mockup includes tables that
+rank VPN apps from high to low transparency scores so that at-a-glance users can assess
+which apps are more or less transparent. This is followed up with a further breakdown of each
+VPN’s composite score and the scores of each factor individually. This section may also
+optionally include details about why a particular factor was ranked in a particular way and
+provide recommendations to address the specific issue. This information will provide
+recommendations to technical audiences on how to address lack of transparency but can be
+excluded from reports to non-technical audiences
