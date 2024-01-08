@@ -19,7 +19,7 @@
 
 == Notes ==
 
-<<!-- [[File:https://github.com/bmixonba/vpn-osint/blob/main/doc/VPNMasterProxy/imgs/vpnmasterproxy-logo.png|thumb]] -->
+<!-- [[File:https://github.com/bmixonba/vpn-osint/blob/main/doc/VPNMasterProxy/imgs/vpnmasterproxy-logo.png|thumb]] -->
 
 == Business Operations ==
 
