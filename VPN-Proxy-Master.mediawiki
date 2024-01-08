@@ -17,7 +17,9 @@
 | sdkName = free.vpn.unblock.proxy.vpn.master.pro;
 }}
 
-<!-- [[File:https://github.com/bmixonba/vpn-osint/blob/main/doc/VPNMasterProxy/imgs/vpnmasterproxy-logo.png|thumb]] -->
+[[Has googleplay_downloads::50,000,000]]
+[[Has googleplay_reviews::947,000]]
+[[Has googleplay_email::vpnproxymaster@lemonclove.net]]
 
 == Business Operations ==
 
