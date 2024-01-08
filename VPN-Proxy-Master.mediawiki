@@ -19,11 +19,11 @@
 
 == Notes ==
 
-[[File:https://github.com/bmixonba/vpn-osint/blob/main/doc/VPNMasterProxy/imgs/vpnmasterproxy-logo.png|thumb]]
+<<!-- [[File:https://github.com/bmixonba/vpn-osint/blob/main/doc/VPNMasterProxy/imgs/vpnmasterproxy-logo.png|thumb]] -->
 
 == Business Operations ==
 
-[[File:doc/VPNMasterProxy/imgs/vpnmasterproxy-logo.png|thumb|Caption text]] 
+[[File:https://raw.githubusercontent.com/bmixonba/vpn-osint/main/doc/VPNMasterProxy/imgs/vpnmasterproxy-logo.png|thumb|Caption text]] 
 
 TDomain registrar, Amazon
 vpn_server_ip_owner = Zenlayer, Alibaba Cloud Computing (Beijing) Co. Ltd.
