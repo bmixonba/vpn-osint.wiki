@@ -1,0 +1,99 @@
+== Objectives ==
+VPNs are security critical applications that people use to bypass geo-blocking, circumvent
+censorship, and protect their connections from adversaries in repressive environments. Many
+VPNs in repressive countries have well over 1,000,000 downloads and monthly active users.
+Their security is dependent on the owners, operators, and developers of these systems yet
+when the details about who owns, operates, and develops these systems are unavailable, it
+calls into question the intentions of these parties. The VPN-OSINT Transparency Report Project
+has three primary goals:
+
+1. Identify the owners, operators, and developers of VPN software used by people in
+repressive countries to bring transparency to this space
+
+2. Inform users about the degree to which VPN services are operating transparently, and
+
+3. Encourage large organizations like Apple and Google to take the safety of individuals of
+repressive environments more seriously by clearly identifying VPN applications that
+operate transparently and those that do not.
+
+The VPN-OSINT Transparency Report will achieve this by collecting and aggregating open
+source intelligence (OSINT) from disparate sources on the web, synthesizing this information
+using the Transparency Score, a metric similar to a credit score, and providing details about the
+transparent and non-transparent organizations in the VPN landscape as well as making
+recommendations on how organizations can increase their transparency. This scoring
+methodology is different from simply ranking VPNs from “best” to “worst” because providers that
+are open about their development, VPNs such as TunnelBear, Lantern, Psiphon, and Mullvad,
+who appear to operate transparently all score equally high (850), whereas other VPNs such as
+those listed in Table 1, score low (500). This is desirable as it does not create contentious
+situations where VPNs have to compete against each other for a single top spot. The
+preliminary analysis indicates that TunnelBear, Lantern, Psiphon, and Mullvad all score high on
+transparency and so no contention is created in the community - transparency is rewarded
+equally.
+
+Data are collected from sites like the Google Play and Apple App store, company websites,
+WHOIS records, social media sites such as Reddit, Twitter, Telegram, Hackernews, public git
+repositories, as well as analytical techniques based on automated analysis to compare source
+code to detect repackaging of applications, and CrypotSluice to analyze transport layer security.
+Finally, for a selection of applications, manual analysis will be conducted to determine whether
+the applications have other weaknesses, such as those introduced by third-party libraries, that
+could undermine user security through data exposure or other issues
+
+Table 1. Below are a set of VPN apps with tens to hundred of millions of total downloads that
+are also popular in Indonesia, Russia, India, Pakistan, Saudi Arabia, Brazil, and the UAE. I
+found several indicators for each app that they are likely candidates for further consideration
+and manual analysis. Each of these apps either had no website, a website that is poorly
+designed or only a few characters long, or the website listed on the Google Play store simply
+points back to the Play store. Some websites did have links to social media such as Twitter
+telegram, or Reddit, but the links do not point to anything and few references to these apps
+exist online. None of the applications appear to have code on Github, gitlab, or gitee suggesting
+they are not open source.
+
+Automated data collection will be sourced from websites such as sensortower, Google,
+ChatGPT, Github, gitlab, gitee, Twitter, Reddit, Hacker News, etc. I will initially rely on US-based
+web services such as those listed (the exception is gitee which is a Chinese git service) to
+bootstrap data sourcing and add foreign data sources such as websites as they are discovered.
+
+Data will be collected from websites such as sensortower.com, appfigures.com, Google, Github,
+gitlab, gitee, Twitter, Reddit, Hacker News, telegram, discord, etc. I will initially rely on US-based
+web services such as those listed (the exception is gitee which is a Chinese git service) to
+bootstrap data sourcing and add foreign data sources such as websites as they are discovered.
+
+The current approach is a composite scoring system using the following equation:
+
+Transparency Score = b * B + n * N + d * D + s * S + m * M
+
+The upper case letters represent a numeric value associated with each Transparency Factor
+and the lower case represent factor weights. The following describes proposed information
+included in each transparency factor:
+
+- Business Operations
+
+- Social Media
+
+- Network Operations
+
+- Developer
+
+- Miscellaneous 
+
+=== (B)usiness Operations Transparency === 
+
+will consider factors such as whether the VPN has an
+associated web page, whether there is an “About” page with information about the company’s
+staff, developers, management team, and other individuals; email addresses, such as whether it
+appears to be a personal gmail account or a business email address; whether it has a privacy
+policy; what specific user-information the company collects based on the account creation
+process and what is stated in the privacy policy, and from where the organization is
+headquartered. Organizations with a functional website that actually exists, such as Mullvad,
+Psiphon, Lantern, and TunnelBear have such websites, would score well for Business
+Operations Transparency, whereas the apps listed in Table 1 by and large do not have
+functional websites score lower. Organizations that are headquartered from countries with high
+Reporters without Borders (https://rsf.org/en/index) and Freedom House
+(https://freedomhouse.org/countries/freedom-world/scores) indices will have higher scores than
+those with lower scores. An exception I will consider is infrastructure location. Different regions
+govern PII, data retention, and communications differently. While a provider may be located in a
+less repressive region, they will likely be required to collect specific information to comply with
+local laws. I will identify the VPN server locations as stated in their server list. I will factor in how
+the company handles data and provide details about how their policy differs across
+infrastructure geographies, which should be provided in the privacy policy or similar
+documentation
