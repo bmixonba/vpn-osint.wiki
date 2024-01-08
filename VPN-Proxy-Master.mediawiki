@@ -18,6 +18,8 @@
 }}
 
 == Notes ==
+![](
+[[File:https://github.com/bmixonba/vpn-osint/blob/main/doc/VPNMasterProxy/imgs/vpnmasterproxy-logo.png|thumb|alt=A white pillar with an inscription reading "Tu spoczywa serce Fryderyka Chopina. Here rests the heart of Frederick Chopin." Below the inscription is a heart-shaped flower wreath.|Inscription on the pillar containing [[Frédéric Chopin]]'s heart in Warsaw's [[Holy Cross Church, Warsaw|Holy Cross Church]]]]
 
 <!-- Other properties with the person as subject go here. -->
 <!--
