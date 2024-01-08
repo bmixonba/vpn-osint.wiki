@@ -7,6 +7,14 @@
 | keywords = 
 | domain_registrar = Amazon
 | vpn_server_ip_owner = Zenlayer, Alibaba Cloud Computing (Beijing) Co. Ltd.
+| google_play = True
+| google_play_downloads = 50,000,000
+| google_play_reviews = 947,000
+| google_play_stars = 4.7
+| containsAds = True
+| google_play_email_address = vpnproxymaster@lemonclove.net
+| google_play_physical_address = 18 Robinson Rd, Singapore, https://maps.google.com/?q=18%20ROBINSON%20ROAD%20#15-01%20SINGAPORE%20048547
+| sdkName = free.vpn.unblock.proxy.vpn.master.pro
 }}
 
 == Notes ==
@@ -17,7 +25,20 @@
 ;Email:[[Has email::]]
 -->
 
-== Business Relationships ==
+== Business Operations ==
+
+<!-- [[Link Text|nameofwikipage]]. -->
+[[Logo| https://github.com/bmixonba/vpn-osint/blob/main/doc/VPNMasterProxy/imgs/vpnmasterproxy-logo.png]]
+
+TDomain registrar, Amazon
+vpn_server_ip_owner = Zenlayer, Alibaba Cloud Computing (Beijing) Co. Ltd.
+google_play = True
+google_play_downloads = 50,000,000
+google_play_reviews = 947,000
+google_play_stars = 4.7
+containsAds = True
+google_play_email_address = vpnproxymaster@lemonclove.net
+google_play_physical_address = 18 Robinson Rd, Singapore, https://maps.google.com/?q=18%20ROBINSON%20ROAD%20#15-01%20SINGAPORE%20048547
 
 VPN Master Proxy's IP space is allocated from Amazon's IP space. 
 Miami FL, Zenlayer, Inc
