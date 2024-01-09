@@ -1,4 +1,6 @@
 == Overview == 
+
+[[https://raw.githubusercontent.com/bmixonba/vpn-osint/main/doc/VPNSuperUnlimitedProxy/vpnsuperunlimited-logo.png|thumb|Logo]]
 <!--
 [[Has adlibrary::True]]
 [[Has googleplay_downloads::50,000,000]]
@@ -9,6 +11,12 @@
 This VPN app was the second highest ranking tool in Nepal according to XXX.
 
 === Business Operations ===
+
+<!-- 
+[[Has website::https://mobilejump.mobi/]]
+-->
+
+Website is located at [[https://mobilejump.mobi/]]
 
 === Social Media === 
 
