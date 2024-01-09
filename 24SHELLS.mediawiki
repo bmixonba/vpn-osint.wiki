@@ -3,3 +3,14 @@
 
 Website 
 https://www.24shells.net/about-us/
+
+=== Social Media ===
+
+==== Twitter ====
+https://twitter.com/24shells
+
+==== LinkedIn ====
+https://www.24shells.net/about-us/#
+
+==== Facebook ====
+https://www.facebook.com/24Shells
