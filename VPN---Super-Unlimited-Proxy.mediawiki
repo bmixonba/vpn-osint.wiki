@@ -64,7 +64,8 @@ Ikev2 : 67.220.180.82 LA LosAngeles3
 - LosAngeles3: 67.220.180.82
 
 ===== SantaClara =====
-- 167.88.61.28, GLOBALTELEHOST, GTHost, Kolesnyk, Taras
+- 167.88.61.28, [[GlobalTeleHost|GTHost]] , Kolesnyk, Taras
+
 
 === Client ===
 
