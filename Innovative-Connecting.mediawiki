@@ -5,3 +5,12 @@ https://turbovpn.com/
 ==== Privacy Policy ====
 
 https://turbovpn.com/policy
+
+==== Software ====
+
+
+[[Turbo VPN - Secure VPN Proxy]]
+
+[[Turbo VPN Lite - VPN Proxy]]
+
+[[VPN Monster - Secure VPN Proxy]]
