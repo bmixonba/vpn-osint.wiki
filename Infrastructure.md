@@ -5,3 +5,5 @@
 [[GlobalTeleHost]]
 
 [[GCore]]
+
+[[m247]]
