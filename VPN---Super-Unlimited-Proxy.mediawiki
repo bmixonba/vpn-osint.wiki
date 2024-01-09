@@ -50,6 +50,11 @@ Google play address : 541 jefferson ave ste 100 redwood city ca 94063
 
 === Server App ===
 
+<!-- [[Has ikev2::True]]
+[[Has openvpn::True]]-->
+OpenVPN : 193.186.4.213 -- google ireland
+Ikev2 : 67.220.180.82 LA LosAngeles3
+
 === Client ===
 
 === Misc. ===
