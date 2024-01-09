@@ -14,9 +14,37 @@ This VPN app was the second highest ranking tool in Nepal according to XXX.
 
 <!-- 
 [[Has website::https://mobilejump.mobi/]]
+[[Has country::Singapore]] 
+[[Has businessEmail::contact@mobilejump.info]]
 -->
 
 Website is located at [[https://mobilejump.mobi/|website]]
+
+
+==== dig ====
+
+dig mobilejump.mobi
+
+172.67.40.202 : Cloudflare
+104.22.69.162 : Cloudflare
+104.22.68.162 : Cloudflare
+
+==== Whois ====
+
+Registrar URL: http://www.godaddy.com/domains/search.aspx?ci=8990
+
+All registrar information is redacted for privacy.
+
+==== Privacy Policy ==== 
+
+Business Names : VPN Super Inc., Free VPN Pte. Ltd, and Mobile Jump Pte. Ltd.
+ c/o Mobile Jump Pte Ltd. 
+
+Prudential Tower Singapore 04971230 Cecil Street #19-08 
+
+Contact email:  contact@mobilejump.info
+
+Google play address : 541 jefferson ave ste 100 redwood city ca 94063
 
 === Social Media === 
 
