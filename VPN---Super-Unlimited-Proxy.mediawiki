@@ -16,7 +16,7 @@ This VPN app was the second highest ranking tool in Nepal according to XXX.
 [[Has website::https://mobilejump.mobi/]]
 -->
 
-Website is located at [[https://mobilejump.mobi/]]
+Website is located at [[https://mobilejump.mobi/|website]]
 
 === Social Media === 
 
