@@ -55,6 +55,17 @@ Google play address : 541 jefferson ave ste 100 redwood city ca 94063
 OpenVPN : 193.186.4.213 -- google ireland
 Ikev2 : 67.220.180.82 LA LosAngeles3
 
+==== Locations ====
+===== LosAngeles =====
+- LosAngeles1: IKEv2,openvpn,192.119.15.194
+- LosAngeles1: IKEv2,openvpn,192.119.15.138
+
+===== LosAngeles2 =====
+- LosAngeles3: 67.220.180.82
+
+===== SantaClara =====
+- 167.88.61.28, GLOBALTELEHOST, GTHost, Kolesnyk, Taras
+
 === Client ===
 
 === Misc. ===
