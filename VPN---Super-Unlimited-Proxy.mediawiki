@@ -16,4 +16,6 @@ This VPN app was the second highest ranking tool in Nepal according to XXX.
 
 === Client ===
 
+=== Misc. ===
+
 Apk name: com.free.vpn.super.hotspot.open
