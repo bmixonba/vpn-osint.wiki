@@ -12,3 +12,10 @@ secure-vpn@free-signal.com
 ==== Domain Registrar ====
 
 Domains by Proxy
+
+==== VPS ====
+
+whois 185.220.68.57
+
+[[GLOBALAXAS]]
+
