@@ -17,3 +17,8 @@ https://scamalytics.com/ip/isp/globalaxs-communications-international-backbone
    to GlobalAXS Communications International backbone, meaning that of the
    web traffic where we have visibility, approximately 62% is suspected
    to be potentially fraudulent.
+
+
+==== Misc. ====
+
+Previously known as GLOBALAXS
