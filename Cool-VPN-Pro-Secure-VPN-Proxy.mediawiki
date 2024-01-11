@@ -1,5 +1,7 @@
 === Google play ===
 
+Developer : [[Cool VPN Team]]
+
 Contains Ads : True 
 
 Reviews : 168,000
