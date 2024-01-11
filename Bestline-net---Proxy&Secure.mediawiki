@@ -1,5 +1,7 @@
 === Google play === 
 
+Url : https://play.google.com/store/apps/details?id=com.bestline.master.unblock.proxy&hl=en_US&gl=US
+
 Contains Ads : True
 
 Reviews : 4,240
