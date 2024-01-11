@@ -12,4 +12,6 @@ https://www.google.com/maps?q=6612+RM+D,+G/F,+BLK+21,+MOUNT+PAVILIA,+Hong+Kong
 
 === Private Policy === 
 
-Their privacy policy reference [[Innovative Connecting PTE LTD]] which is the developer or [[Turbo VPN - Secure VPN Proxy]]. 
+Innovative Connecting
+
+Their privacy policy reference [[Innovative Connecting]] which is the developer or [[Turbo VPN - Secure VPN Proxy]]. 
