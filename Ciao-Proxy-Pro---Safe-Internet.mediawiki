@@ -1,5 +1,9 @@
 === Google play ===
 
+Conains Ads : True
+
+Developer : [[CookieDevs]]
+
 Reviews : 2,410
 
 Review stars : 3.0
@@ -17,3 +21,7 @@ Url : cookiedevs.com
 IP : 34.117.218.242
 
 IP Owner : Google
+
+=== Privacy Polcy === 
+
+References actually developer : True
