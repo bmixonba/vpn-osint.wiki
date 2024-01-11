@@ -1,5 +1,4 @@
 
-
 === Location ===
 
 
@@ -9,7 +8,7 @@ https://www.google.com/maps?q=6612+RM+D,+G/F,+BLK+21,+MOUNT+PAVILIA,+Hong+Kong
 
 
 === Email === 
-3X VPN - Smooth Browsing
+virtualnetworkingtech@gmail.com
 
 === Private Policy === 
 
@@ -19,6 +18,7 @@ Innovative Connecting
 
 Their privacy policy reference [[Innovative Connecting]] which is the developer or [[Turbo VPN - Secure VPN Proxy]].
 
+Email : virtualnetworkingtech@gmail.com
 
 === Domain Name ===
 
