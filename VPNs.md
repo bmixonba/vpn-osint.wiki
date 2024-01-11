@@ -9,3 +9,5 @@
 [[hlonglangvpn]]
 
 [[3X VPN - Smooth Browsing]]
+
+[[Melon VPN]]
