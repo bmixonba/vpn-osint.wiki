@@ -1,4 +1,5 @@
 
+
 === Location ===
 
 
@@ -11,6 +12,8 @@ https://www.google.com/maps?q=6612+RM+D,+G/F,+BLK+21,+MOUNT+PAVILIA,+Hong+Kong
 3X VPN - Smooth Browsing
 
 === Private Policy === 
+
+Google play link : https://storage.googleapis.com/colorvpn/privacy-policy.html
 
 Innovative Connecting
 
