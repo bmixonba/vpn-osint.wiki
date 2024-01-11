@@ -17,4 +17,19 @@ Google play link : https://storage.googleapis.com/colorvpn/privacy-policy.html
 
 Innovative Connecting
 
-Their privacy policy reference [[Innovative Connecting]] which is the developer or [[Turbo VPN - Secure VPN Proxy]]. 
+Their privacy policy reference [[Innovative Connecting]] which is the developer or [[Turbo VPN - Secure VPN Proxy]].
+
+
+=== Domain Name ===
+
+Google play website link : https://melon.freevpnapp.net/
+
+IP : 34.107.144.160
+
+IP owner : Google
+
+=== Domain Registrar ===
+
+whois freevpnapp.net
+
+[[Domain Protection Services, Inc.]] 
