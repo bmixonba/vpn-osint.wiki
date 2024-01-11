@@ -1,10 +1,21 @@
 
-=== Location ===
+=== Google play === 
 
+Contains Ads
 
-663 Clear Water Bay Rd, Clear Water Bay, Hong Kong
+Developer : [[Fruit Security Studio]]
 
-https://www.google.com/maps?q=6612+RM+D,+G/F,+BLK+21,+MOUNT+PAVILIA,+Hong+Kong
+Reviews : 392,000
+
+Review Stars : 3.9
+
+Downloads : 50,000,000
+
+URL : https://play.google.com/store/apps/details?id=com.free.unlimited.lemon.vpn&hl=en_US&gl=US
+
+Address : 663 Clear Water Bay Rd, Clear Water Bay, Hong Kong
+
+Address link : https://www.google.com/maps?q=6612+RM+D,+G/F,+BLK+21,+MOUNT+PAVILIA,+Hong+Kong
 
 
 === Email === 
