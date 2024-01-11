@@ -1,5 +1,7 @@
 === Google play === 
 
+Contains Ads : True
+
 Reviews : 4,240
 
 Downloads : 5,000,000
@@ -12,8 +14,9 @@ Email : yolo.net.technology@gmail.com
 
 Website : https://best.bestline.co/ 
 
-Website Notes : The website looks like [[3xVPN]]
+Website Notes : The website looks like [[3X VPN - Smooth Browsing]]
 
+Developer : [[Unlimited DT Security Studio]]
 
 === Domain ===
 
@@ -22,4 +25,4 @@ IP Owner : Google
 
 === Privacy Policy ===
 
-Same privacy policy as [[3xVPN]]
+Same privacy policy as [[3X VPN - Smooth Browsing]]
