@@ -15,3 +15,5 @@
 [[Bestline net - Proxy&Secure]]
 
 [[Ciao Proxy Pro - Safe Internet]]
+
+[[Cool VPN Pro-Secure VPN Proxy]]
