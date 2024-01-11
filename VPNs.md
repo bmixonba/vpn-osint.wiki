@@ -13,3 +13,5 @@
 [[Melon VPN]]
 
 [[Bestline net - Proxy&Secure]]
+
+[[Ciao Proxy Pro - Safe Internet]]
