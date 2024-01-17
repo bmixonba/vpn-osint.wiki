@@ -1,2 +1,3 @@
+== LinkedIn ==
 
-LinkedIn: https://www.linkedin.com/in/taras-kolesnik-6114198a/
+https://www.linkedin.com/in/taras-kolesnik-6114198a/
