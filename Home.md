@@ -11,4 +11,6 @@ Welcome to the vpn-osint wiki! The goal of this project is to bring greater tran
 
 [[People]]
 
+[[Misc.]]
+
 [[Ranking Websites]]
