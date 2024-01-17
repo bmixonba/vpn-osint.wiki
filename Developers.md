@@ -9,3 +9,7 @@
 [[Angela Rosa]]
 
 [[Pango]]
+
+[[GmbH]]
+
+[[HEXONET GmbH]]
