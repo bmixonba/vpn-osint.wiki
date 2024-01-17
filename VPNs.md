@@ -19,3 +19,5 @@
 [[Cool VPN Pro-Secure VPN Proxy]]
 
 [[Private VPN - Fast VPN Proxy]]
+
+[[SuperVPN Fast VPN Client]]
