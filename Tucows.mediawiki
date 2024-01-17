@@ -2,7 +2,7 @@
 
 website : https://www.tucows.com
 
-=== Subsidiaries ==
+=== Subsidiaries ===
 
 [[Ting Fiber, LLC]]
 
