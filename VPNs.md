@@ -21,3 +21,5 @@
 [[Private VPN - Fast VPN Proxy]]
 
 [[SuperVPN Fast VPN Client]]
+
+[[Hotspot Shield]]
