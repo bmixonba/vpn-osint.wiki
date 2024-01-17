@@ -2,6 +2,10 @@
 
 website : https://www.tucows.com
 
+=== Subsidiaries ==
+
+[[Ting Fiber, LLC]]
+
 === People === 
 
 https://www.tucows.com/leadership
