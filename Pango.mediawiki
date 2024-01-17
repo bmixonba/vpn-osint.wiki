@@ -1,8 +1,12 @@
+== Overview == 
+
 Location : Burlington, MA
 
 Website : https://www.pango.co/
 
 Twitter : https://twitter.com/getpango
+
+Owner : [[Aura]] [1]
 
 == People ==
 
@@ -25,5 +29,6 @@ https://www.pango.co/team/
 [[Alex Coisman]]
 
 [[Jerry Thompson]]
-== Overview == 
 
+
+[1] https://press.auracompany.com/2020-07-07-Aura-Acquires-Digital-Privacy-and-Security-Company-Pango
