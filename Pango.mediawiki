@@ -1,5 +1,7 @@
 == Overview == 
 
+Website : https://www.pango.co/team/
+
 Location : Burlington, MA
 
 Website : https://www.pango.co/
@@ -9,8 +11,6 @@ Twitter : https://twitter.com/getpango
 Owner : [[Aura]] [1]
 
 == People ==
-
-https://www.pango.co/team/
 
 [[Neill Feather]]
 
