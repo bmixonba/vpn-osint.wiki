@@ -27,3 +27,5 @@
 [[LetsVPN]]
 
 [[duckyVPN冲鸭加速]]
+
+[[一键连VPN/一鍵連VPN]]
