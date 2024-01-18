@@ -2,16 +2,21 @@
 
 website : https://letsvpn.world/
 
-=== Google Play ===
+=== Misc. ===
+
+https://www.interhelp.net/letsvpn-world/en/collections/1611781-%E4%B8%AD%E6%96%87%E5%B8%AE%E5%8A%A9
+
+ 
+== Google Play ==
 
 Reviews : 65,800
 Review Stars : 4.3
 Downloads : 5,000,000
 
-==== Deverloper  ====
+=== Deverloper  ===
 
 [[LetsGo Network]]
 
-=== X === 
+== X ==
 
 https://twitter.com/letsvpn
