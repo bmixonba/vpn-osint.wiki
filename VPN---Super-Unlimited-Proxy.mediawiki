@@ -20,7 +20,6 @@ This VPN app was the second highest ranking tool in Nepal according to XXX.
 
 Website is located at [[https://mobilejump.mobi/|website]]
 
-
 ==== dig ====
 
 dig mobilejump.mobi
@@ -37,7 +36,7 @@ All registrar information is redacted for privacy.
 
 ==== Privacy Policy ==== 
 
-Business Names : VPN Super Inc., Free VPN Pte. Ltd, and Mobile Jump Pte. Ltd.
+Business Names : [[VPN Super Inc.]], [[Free VPN Pte. Ltd]], and [[Mobile Jump Pte. Ltd.]]
  c/o Mobile Jump Pte Ltd. 
 
 Prudential Tower Singapore 04971230 Cecil Street #19-08 
