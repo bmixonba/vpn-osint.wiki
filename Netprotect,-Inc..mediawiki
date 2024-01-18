@@ -3,6 +3,10 @@
 DNS primary : 64.145.73.5
 
 DNS Secondary : 209.107.219.5
+
+=== Address ===
+
+NetProtect Ltd, 236 Strovolos Avenue, Strovolos, 2048, Nicosia, Cyprus
  
 == X ==
 
