@@ -23,3 +23,5 @@
 [[SuperVPN Fast VPN Client]]
 
 [[Hotspot Shield]]
+
+[[LetsVPN]]
