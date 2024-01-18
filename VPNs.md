@@ -25,3 +25,5 @@
 [[Hotspot Shield]]
 
 [[LetsVPN]]
+
+[[duckyVPN冲鸭加速]]
