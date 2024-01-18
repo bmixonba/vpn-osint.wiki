@@ -15,6 +15,12 @@ https://support.astrovpn.co/en/articles/7929269-how-do-i-set-up-astrovpn
 
 === Reddit ===
 
+==== Users ====
+
+https://www.reddit.com/user/BudgetUnlikely2719/
+
+==== Articles ====
+
 https://www.reddit.com/r/ChinaVPN/comments/160hgmv/astrovpn_open_discussion_about_china_bypassing/
 
 === Discord ===
@@ -30,3 +36,9 @@ https://www.linkedin.com/company/veilock/
 === Github ===
 
 https://github.com/funhaji/AstroVPN/blob/main/Ali
+
+== Misc. Media ==
+
+=== News Articles ===
+
+https://www.hackread.com/chinese-apt-fake-signal-telegram-app-stores/
