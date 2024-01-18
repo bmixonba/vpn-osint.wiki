@@ -2,6 +2,10 @@
 
 Chinese VPN
 
+=== Product ===
+
+[[malus]]
+
 == X ==
 
 https://twitter.com/getmalus
