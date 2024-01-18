@@ -7,3 +7,6 @@ From 2017 to 2020, I worked in the private sector at a start up in New Mexico ca
 In Spring 2020, I left RiskSense to pursue my PhD in earnest and transferred to ASU under the mentorship of Dr. Jedidiah Crandall. During this time, my research has focused broadly on developing attacks and defenses against computer systems. The first attack Jed and I developed together were multiple attacks against VPNs that we called [Network Alchemy](https://www.breakpointingbad.com/2021/09/08/Port-Shadows-via-Network-Alchemy.html). These attacks allow the attacker to place himself between a VPN client and server from an initially off-path position, break the VPN anonymity, or reroute VPN client packets to an attacker. From 2021-2022 I was an OTF ICFP fellow at University of Michigan where I developed CryptoSluice, a tool for automatically identifying weak and unencrypted traffic at scale in an ethical way and that allows an analyst to identify and prioritize which applications to analyze.
 
 My current project is developing tools and techniques to identify the actors and entities behind the VPNs being used in Apps stores and elsewhere online.  
+
+
+# Jedidiah Crandall
