@@ -31,3 +31,5 @@
 [[一键连VPN/一鍵連VPN]]
 
 [[malus]]
+
+[[Malus VPN for TV]]
