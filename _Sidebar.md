@@ -1,5 +1,9 @@
 [[Home]]
 
+[[Researcher Background]]
+
+[[VPN Background]]
+
 [[Transparency Scoring]]
 
 [[VPNs]]
