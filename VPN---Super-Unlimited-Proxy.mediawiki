@@ -8,7 +8,7 @@
 [[Has googleplay_stars::4.6]]
 -->
 
-This VPN app was the second highest ranking tool in Nepal according to [similarweb|https://www.similarweb.com/].
+This VPN app was the second highest ranking tool in Nepal according to [[https://www.similarweb.com/|similarweb]].
 
 === Business Operations ===
 
