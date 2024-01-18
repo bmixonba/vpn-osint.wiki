@@ -1,0 +1,32 @@
+== Operations ==
+
+
+=== Website === 
+
+Website : https://veilock.com/
+
+https://support.astrovpn.co/en/articles/7929269-how-do-i-set-up-astrovpn
+
+=== Google play ===
+
+== Social Media ==
+
+=== X ===
+
+=== Reddit ===
+
+https://www.reddit.com/r/ChinaVPN/comments/160hgmv/astrovpn_open_discussion_about_china_bypassing/
+
+=== Discord ===
+
+https://discord.com/invite/g2Uk73j
+
+=== LinkedIn === 
+
+https://www.linkedin.com/company/veilock/
+
+== Development ==
+
+=== Github ===
+
+https://github.com/funhaji/AstroVPN/blob/main/Ali
