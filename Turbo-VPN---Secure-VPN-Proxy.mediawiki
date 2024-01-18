@@ -1,4 +1,5 @@
 == Google play ==
+
 URL : https://play.google.com/store/apps/details?id=free.vpn.unblock.proxy.turbovpn
 
 apk : free.vpn.unblock.proxy.turbovpn
@@ -49,27 +50,43 @@ conntrack@noob:~$ dig turbovpn.com
 
 ;; ANSWER SECTION:
 turbovpn.com.		3360	IN	CNAME	d1xczpacidm71k.cloudfront.net.
+
 d1xczpacidm71k.cloudfront.net. 60 IN	A	18.154.101.33
+
 d1xczpacidm71k.cloudfront.net. 60 IN	A	18.154.101.52
+
 d1xczpacidm71k.cloudfront.net. 60 IN	A	18.154.101.80
+
 d1xczpacidm71k.cloudfront.net. 60 IN	A	18.154.101.42
 
 === whois ===
 
 $ whois turbovpn.com
+
 Registrant Organization: Domain Protection Services, Inc. 
 
 $ whois 18.154.101.33
+
 # start
 
 NetRange:       18.154.0.0 - 18.155.255.255
+
 CIDR:           18.154.0.0/15
+
 NetName:        AMAZON-CF
+
 NetHandle:      NET-18-154-0-0-1
+
 Parent:         AT-88-Z (NET-18-32-0-0-1)
+
 NetType:        Reallocated
+
 OriginAS:       
+
 Organization:   [[Amazon]].com, Inc. (AMAZON-4)
+
 RegDate:        2022-01-21
+
 Updated:        2022-01-21
+
 Ref:            https://rdap.arin.net/registry/ip/18.154.0.0
