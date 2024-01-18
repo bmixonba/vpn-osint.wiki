@@ -35,3 +35,7 @@
 [[Malus VPN for TV]]
 
 [[夜猫VPN]]
+
+[[Thunder VPN - Fast, Safe VPN]]
+
+[[Secure VPN - Safer Internet]]
