@@ -1,4 +1,8 @@
-== Google play ==
+== Business Operations ==
+
+=== Distribution ===
+
+==== Google play ====
 
 URL : https://play.google.com/store/apps/details?id=free.vpn.unblock.proxy.turbovpn
 
@@ -28,8 +32,7 @@ https://twitter.com/turbo_vpn
 
 === Reddit ===
 
-
-== Business Operations ==
+== Network Operations ==
 
 === dig ===
 
