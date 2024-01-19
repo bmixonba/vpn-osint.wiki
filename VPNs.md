@@ -45,3 +45,7 @@
 [[Secure VPN - Safer Internet]]
 
 [[AstroVPN]]
+
+[[Free VPN Proxy]]
+
+[[Signal Secure VPN]]
