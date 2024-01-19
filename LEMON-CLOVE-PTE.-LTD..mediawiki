@@ -9,3 +9,7 @@ Address, Lemon Clove Pte. Limited, 18 ROBINSON ROAD #02-03 18 ROBINSON SINGAPORE
 
 == Product ==
 [[VPN Master Proxy]]
+
+== Affiliated Developers ==
+
+[[Innovative Connecting]]
