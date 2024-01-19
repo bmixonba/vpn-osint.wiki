@@ -4,6 +4,8 @@
 
 [[CookieDevs]]
 
+[[Cool VPN Team]]
+
 [[Unlimited DT Security Studio]]
 
 [[VPN Super Inc]]
