@@ -1,5 +1,7 @@
 [[VPN Proxy Master]]
 
+[[ivpn]]
+
 [[VPN Master Proxy]]
 
 [[1.1.1.1+ WARP: Safer Internet]]
