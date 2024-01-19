@@ -6,6 +6,8 @@
 
 [[Cool VPN Team]]
 
+[[DevArt - VPN Proxy, Weather, Calculator & Recovery]]
+
 [[Unlimited DT Security Studio]]
 
 [[VPN Super Inc]]
