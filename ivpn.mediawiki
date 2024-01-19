@@ -29,7 +29,7 @@ Gibraltar
 https://github.com/ivpn
 
 
-=== Owner ===
+=== People ===
 
 [[Nicholas Pestell]]
 
@@ -39,3 +39,14 @@ https://github.com/ivpn
 
 [[Gorka Pernas]]
 
+[[Natanael Rodriguez]]
+
+[[Juraj Hilje]]
+
+[[Oleksandr Stelnykovych]]
+
+[[Jordan Sullivan]]
+
+[[Marina Tretiakova]]
+
+[[Viktor Vecsei]]
