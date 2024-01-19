@@ -17,6 +17,14 @@ Privacy : https://www.ivpn.net/privacy
 
 https://twitter.com/ivpnnet
 
+=== Mastadon ===
+
+https://mastodon.social/@ivpn
+
+=== Reddit ===
+
+https://www.reddit.com/r/IVPN/
+
 ==== Location ====
 
 Gibraltar
@@ -26,6 +34,7 @@ Gibraltar
 [[Privatus GmbH]]
 
 === Github ===
+
 https://github.com/ivpn
 
 
