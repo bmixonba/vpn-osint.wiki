@@ -17,6 +17,10 @@ Privacy : https://www.ivpn.net/privacy
 
 https://twitter.com/ivpnnet
 
+==== Affiliates ====
+
+https://twitter.com/RavePrivacy/status/1746243120608555134
+
 === Mastadon ===
 
 https://mastodon.social/@ivpn
