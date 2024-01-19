@@ -31,11 +31,29 @@
 
 [[https://raw.githubusercontent.com/bmixonba/vpn-osint/main/doc/VPNMasterProxy/imgs/vpnmasterproxy-logo.png|thumb|VPN Proxy Master Logo]] 
 
-== Google Play ==
+=== Google Play ===
 
 https://play.google.com/store/apps/details?id=free.vpn.unblock.proxy.vpn.master.pro&hl=en_US&gl=US
 
-[[LEMON CLOVE PTE. LTD.]]
+Contains ads : True
+
+Review Stars  :4.7
+
+Reviews : 952,000
+
+Downloads : 50M+
+
+Developer : [[LEMON CLOVE PTE. LTD.]]
+
+Support Email : vpnproxymaster@lemonclove.net
+
+Website : https://vpnproxymaster.com/
+
+Physical Address : 18 Robinson Rd, Singapore
+
+== Social Media == 
+
+== Network Operation == 
 
 vpn_server_ip_owner = [[Zenlayer, Inc]] Alibaba Cloud Computing (Beijing) Co. Ltd.
 
@@ -46,17 +64,19 @@ Alibaba Cloud Computing (Beijing) Co. Ltd.
 
 [[David Xie]]
 
-== Social Media == 
 
-== Network Operation == 
 
-== Server == 
+=== Server ===
 
 Free VPN IP = 128.1.190.11
 Owner = 
 
 == Client == 
+
+=== Shared Objects ===
+
 Libstrongswan.so
+
 Libopenvpn.so
 
 Free IP: 128.1.190.11
