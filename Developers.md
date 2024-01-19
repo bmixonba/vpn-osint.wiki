@@ -2,6 +2,8 @@
 
 [[Fruit Security Studio]]
 
+[[CookieDevs]]
+
 [[Unlimited DT Security Studio]]
 
 [[VPN Super Inc]]
