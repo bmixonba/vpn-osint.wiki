@@ -6,9 +6,11 @@ googleplay_reviews=906,000
 == Overview ==
 
 
-1.1.1.1+ WARP is a VPN offered by Cloudflare. 
+1.1.1.1+ WARP is a VPN offered by [[Cloudflare]]. 
 <!--
 [[Has developer::Cloudflare]]
 [[Has adlibrary::False]]
 
 -->
+
+Developer : [[Cloudflare]]
