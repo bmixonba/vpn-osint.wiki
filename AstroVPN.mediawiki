@@ -13,13 +13,25 @@ https://support.astrovpn.co/en/articles/7929269-how-do-i-set-up-astrovpn
 
 === X ===
 
+=== Influencers ===
+
+https://twitter.com/morganroseof02
+
 === Reddit ===
+
+==== subreddits ====
+
+https://www.reddit.com/r/astrovpn/
+
+https://www.reddit.com/r/veilock/
 
 ==== Users ====
 
 https://www.reddit.com/user/BudgetUnlikely2719/
 
 ==== Articles ====
+
+https://www.reddit.com/r/Express_VPN/
 
 https://www.reddit.com/r/ChinaVPN/comments/160hgmv/astrovpn_open_discussion_about_china_bypassing/
 
@@ -35,9 +47,36 @@ https://www.linkedin.com/company/veilock/
 
 === Github ===
 
+==== Account ====
+
+https://github.com/Veilock
+
+==== References ====
+
 https://github.com/funhaji/AstroVPN/blob/main/Ali
 
+=== Matrix ===
+
+https://element.dkwc.org/#/login
+
+
 == Misc. Media ==
+
+=== Trust Pilot ===
+
+Physical Address :
+    37 South Street
+    53538
+    Fort Atkinson
+    United States
+
+
+==== usphonebook ====
+
+===== People =====
+Anthony N Nevins , Age 47 
+
+Riley Nevins,  https://www.linkedin.com/posts/riley-nevins-009a431b3_astrovpn-rebrands-to-veilock-activity-7151662066322305024-HsBC/
 
 === News Articles ===
 
