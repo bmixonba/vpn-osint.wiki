@@ -1,12 +1,19 @@
 == Employment == 
 
-=== Position === 
-CEO 
+Company : [[Zenlayer, Inc]]
+
+Position : Founder & CEO 
 
 == Membership == 
-Member of [[PTC Advisory Council]], [[ChinaCache International Holdings]], [[China Telecom Americas Multa Communications Inc]] (CLEC)
+
+[[PTC Advisory Council]]
+
+[[ChinaCache International Holdings]]
+
+[[China Telecom Americas Multa Communications Inc]] (CLEC)
 
 === Education ===
 
 [[Donghua University]]
+
 [[Harvard University]]
