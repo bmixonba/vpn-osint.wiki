@@ -4,6 +4,12 @@ website:
 
 $ whois vpncompare.co.uk
 
+== VPN reviews ==
+
+[[Thunder VPN]]
+
+article url : https://www.vpncompare.co.uk/thunder-vpn-safe-to-use/
+
 Domain name:
 vpncompare.co.uk
 
