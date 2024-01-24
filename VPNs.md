@@ -49,3 +49,5 @@
 [[Free VPN Proxy]]
 
 [[Signal Secure VPN]]
+
+[[Secure VPN - Safer Internet]]
