@@ -2,6 +2,8 @@
 
 type : vpn app
 
+== Business Operations ==
+
 === Website ===
 
 Company : [[Wildlook Tech Pte Ltd]]
@@ -10,7 +12,9 @@ Address :  1 PAYA LEBAR LINK #04-01 PAYA LEBAR QUARTER SINGAPORE (408533)
 
 Company Email :  wild.look.tech@outlook.com
 
-=== Google Play Information ===
+=== Distribution ===
+
+==== Google Play ====
 
 Contains Ads
 
@@ -20,9 +24,9 @@ Reviews: 285,000
 
 Review Stars: 3.8
 
-Google play email : supernintendofans2018@gmail.com
+Support email : supernintendofans2018@gmail.com
 
-http://vpnmelon.co/static/wildlook-tech/index.html
+website : http://vpnmelon.co/static/wildlook-tech/index.html
 
 Address: 11 Changi S Ln, Singapore 486154,  https://maps.google.com/?q=11%20CHANGI%20SOUTH%20LANE%20#04%0AONN%20WAH%20BUILDING%20SINGAPORE
 
