@@ -1,4 +1,6 @@
-== Overview == 
+== Overview ==
+
+type : vpn app
 
 [[https://raw.githubusercontent.com/bmixonba/vpn-osint/main/doc/VPNSuperUnlimitedProxy/vpnsuperunlimited-logo.png|thumb|Logo]]
 <!--
