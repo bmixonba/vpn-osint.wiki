@@ -1,3 +1,6 @@
+== Overview ==
+
+founder : [[Taras Kolesny]] 
 
 === Social Media ===
 
@@ -9,5 +12,3 @@ https://www.facebook.com/GTHostCOM/
 === Whois ===
 
 ==== OrgNOC (Organization Network Operating Center) ====
-
-[[Taras Kolesny]] 
