@@ -14,3 +14,6 @@ Privacy policy : https://thunder.free-signal.com/Terms%20of%20Service.html
 
 Developer : [[Signal Lab]]
 
+== Reviews == 
+
+[[vpncompare]]
