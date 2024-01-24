@@ -5,6 +5,7 @@ googleplay_reviews=906,000
 
 == Overview ==
 
+type : vpn app
 
 1.1.1.1+ WARP is a VPN offered by [[Cloudflare]]. 
 <!--
