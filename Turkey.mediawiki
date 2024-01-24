@@ -18,14 +18,6 @@ article : https://github.com/net4people/bbs/issues/317
 
 [[Proton VPN]]
 
-[[Surfshark]]
-
-[[Ipvanish]]
-
-[[Cyberghost]]
-
-[[Proton VPN]]
-
 [[Surfshark VPN]]
 
 [[Super VPN]]
