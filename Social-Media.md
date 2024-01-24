@@ -11,3 +11,5 @@ Instead of me listing this information out by hand I need to list everything wit
 [[Reddit]]
 
 [[vc.ru]]
+
+[[infosec.exchange]]
