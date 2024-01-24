@@ -1,6 +1,10 @@
 == Overview == 
 
-Freedom on the Internet score :  Not free 
+https://freedomhouse.org/countries/freedom-net/scores?sort=asc&order=Total%20Score%20and%20Status
+
+Freedomhouse score : 30
+
+Freedomhouse status :  Not free 
 
 == Blocked VPNs ==
 
@@ -19,8 +23,6 @@ article : https://github.com/net4people/bbs/issues/317
 [[Ipvanish]]
 
 [[Cyberghost]]
-
-
 
 [[Proton VPN]]
 
