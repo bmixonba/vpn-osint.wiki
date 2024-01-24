@@ -1,3 +1,5 @@
+type : vpn app
+
 === Google play ===
 
 Developer : [[Cool VPN Team]]
