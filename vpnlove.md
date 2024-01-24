@@ -1,0 +1,1 @@
+website : https://storage.googleapis.com/vpnlove/index.html#/top/assessment-methodology
