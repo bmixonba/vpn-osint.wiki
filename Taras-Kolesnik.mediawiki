@@ -1,3 +1,9 @@
+== Overview ==
+
+type : person
+
+role : 
+
 == LinkedIn ==
 
 https://www.linkedin.com/in/taras-kolesnik-6114198a/
