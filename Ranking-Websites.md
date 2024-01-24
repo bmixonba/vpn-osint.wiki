@@ -1,5 +1,7 @@
 [[VPNPro]]
 
+[[vpncompare]]
+
 [[VPN Ranks]]
 
 [[eNom, LLC]]
