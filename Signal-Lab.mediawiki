@@ -23,5 +23,5 @@ whois 185.220.68.57
 
 [[Secure VPN Safer Internet]]
 
-[[Thunder VPN - Fast, Safe VPN]]
+[[Thunder VPN Fast, Safe VPN]]
 
