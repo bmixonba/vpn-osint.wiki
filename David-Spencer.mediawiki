@@ -4,6 +4,9 @@ type : Person
 
 role : vpn reviewer
 
+positions : CEO [[Taiwan Policy Center]],
+
+
 organization : [[vpncompare]]
 
 == Social Media == 
@@ -11,5 +14,7 @@ organization : [[vpncompare]]
 === X ===
 
 https://twitter.com/dspencer47
+
+references CEO [[Taiwan Policy Center]]
 
 ==
