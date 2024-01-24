@@ -1,3 +1,8 @@
+== NOTICE ==
+
+Some of this information needs to be verified. For example, Christopher Vella is a real person
+that founded a company called Signal Lab, but this does not seem like the real owner or something.
+
 ==== Website ====
 
 https://secure.free-signal.com/
