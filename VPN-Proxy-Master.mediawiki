@@ -27,6 +27,8 @@
 [[Has domain_registrar::Amazon]]
 -->
 
+type: vpn app
+
 == Business Operations ==
 
 [[https://raw.githubusercontent.com/bmixonba/vpn-osint/main/doc/VPNMasterProxy/imgs/vpnmasterproxy-logo.png|thumb|VPN Proxy Master Logo]] 
