@@ -40,7 +40,7 @@
 
 [[夜猫VPN]]
 
-[[Thunder VPN - Fast, Safe VPN]]
+[[Thunder VPN Fast, Safe VPN]]
 
 [[Secure VPN - Safer Internet]]
 
