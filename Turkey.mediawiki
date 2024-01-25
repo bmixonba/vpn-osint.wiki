@@ -6,7 +6,9 @@ Freedomhouse score : 30
 
 Freedomhouse status :  Not free 
 
-== Blocked VPNs ==
+== Media ==
+
+=== Blocked VPNs ===
 
 article : https://www.turkishminute.com/2023/12/18/turkey-tightened-internet-censorship-ban-access-to-16-vpn-providers/
 
