@@ -26,6 +26,8 @@ website : https://www.vpncompare.co.uk/russia-blocks-vpn-services/
 
 "An in-depth report published by TheIns.ru has detailed how this system is working, its costs, and which companies are involved in it. TorrentFreak has outlined some of the details of this report."
 
+"So, while it is clear that the number of available VPN services has already declined sharply and is likely to decrease still further in the weeks and months ahead, we can be optimistic that the best VPNs will remain accessible in Russia and continue to provide access to the free and open internet that many Russian citizens crave."
+
 ==== VPNs ====
 
 ===== Blocked VPNs =====
