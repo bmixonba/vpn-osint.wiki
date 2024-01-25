@@ -1,3 +1,5 @@
+TODO: Switch to semantic media wiki so we can just build the list dynamically based on objects that have a type of vpn app.
+
 [[VPN Proxy Master]]
 
 [[ivpn]]
