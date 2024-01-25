@@ -8,6 +8,8 @@ access_time : 2024-01-25-30-20-00
 
 website : https://freedomhouse.org/explore-the-map?type=fotn&year=2023&country=CHN
 
+internet_freedom_status : not_free
+
 obstacles_to_access : 7 / 25
 
 limits_on_content : 2 / 35
