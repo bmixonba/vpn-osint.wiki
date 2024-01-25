@@ -17,6 +17,10 @@ limits_on_content : 5 / 35
 violations_of_user_rights : 6 / 40
 
 === Censorship === 
+==== Media ====
+website : https://theins.ru/en/politics/265749
+
+"One way to bypass those “dumb” blockings was to constantly change the IP addresses the service connected to, a tactic successfully employed by Proton, Red Shield, and other applications, allowing them to resume functioning. Some VPN services, typically less popular and not in the focus of Roskomnadzor, continued to operate uninterrupted."
 
 ==== VPNs ====
 
