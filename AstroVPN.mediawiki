@@ -1,3 +1,7 @@
+== Overview == 
+
+type : vpn app
+
 == Operations ==
 
 
@@ -7,7 +11,10 @@ Website : https://veilock.com/
 
 https://support.astrovpn.co/en/articles/7929269-how-do-i-set-up-astrovpn
 
-=== Google play ===
+== Business Operations ==
+
+=== Distribution ===
+==== Google play ====
 
 == Social Media ==
 
