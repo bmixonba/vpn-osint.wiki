@@ -1,6 +1,23 @@
 == Overview ==
 
+== Internet Freedom ==
+
+=== Freedom House ===
+
+access_time : 2024-01-25-03-20-00
+
+website : https://freedomhouse.org/explore-the-map?type=fotn&year=2023&country=RUS
+
+internet_freedom_status : not_free
+
+obstacles_to_access : 10 / 25
+
+limits_on_content : 5 / 35
+
+violations_of_user_rights : 6 / 40
+
 == Media ==
+
 
 === Blocked VPNs ===
 
