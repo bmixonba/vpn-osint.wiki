@@ -1,3 +1,7 @@
+== Overview ==
+
+type : vpn review site 
+
 website : https://storage.googleapis.com/vpnlove/index.html#/top/assessment-methodology
 
 | Главные критерии формируются так (пункты, влияющие на оценку):
