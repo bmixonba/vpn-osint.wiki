@@ -1,6 +1,8 @@
 == Overview ==
 
-© 2024 冲鸭加速 (© 2024 Rushing Duck Acceleration)
+type : vpn app
+
+owner : © 2024 冲鸭加速 (© 2024 Rushing Duck Acceleration)
 
 === X ===
 
