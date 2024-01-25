@@ -4,14 +4,24 @@
 
 ==== Freedom House ====
 
-Obstacles to Access : 7 / 25
+access_time : 2024-01-25-30-20-00
 
-Limits on Content : 2 / 35
+website : https://freedomhouse.org/explore-the-map?type=fotn&year=2023&country=CHN
 
-Violations of User Rights : 0 / 40
+obstacles_to_access : 7 / 25
+
+limits_on_content : 2 / 35
+
+violations_of_user_rights : 0 / 40
 
 === Censorship ===
+
 ==== VPNs ====
+
 ===== Blocked VPNs =====
 
+TODO: List the VPNs blocked in China.
+
 ===== Working VPNs =====
+
+TODO: List working VPNs in China.
