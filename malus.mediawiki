@@ -1,15 +1,19 @@
 == Overview ==
 
+type : vpn app
+
 website : https://getmalus.com/
 
-== Google play ==
+== Business Operations ==
 
+=== Distribution ===
 
+==== Google play ====
 
 Location : 10 Anson Rd, #13 09 International Plaza, Singapore 079903
 
 Email : 
 
-=== Developer ===
+== Developer ==
 
 [[STARBUFFER]]
