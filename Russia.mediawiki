@@ -22,6 +22,10 @@ website : https://theins.ru/en/politics/265749
 
 "One way to bypass those “dumb” blockings was to constantly change the IP addresses the service connected to, a tactic successfully employed by Proton, Red Shield, and other applications, allowing them to resume functioning. Some VPN services, typically less popular and not in the focus of Roskomnadzor, continued to operate uninterrupted."
 
+website : https://www.vpncompare.co.uk/russia-blocks-vpn-services/
+
+"An in-depth report published by TheIns.ru has detailed how this system is working, its costs, and which companies are involved in it. TorrentFreak has outlined some of the details of this report."
+
 ==== VPNs ====
 
 ===== Blocked VPNs =====
