@@ -25,3 +25,5 @@
 [[top10vpn]]
 
 [[cybernews]]
+
+[[platinmods]]
