@@ -1,5 +1,7 @@
 == Overview ==
 
-== Reports ==
+== Media ==
 
-https://www.vpncompare.co.uk/russia-blocks-vpn-services/
+=== Blocked VPNs ===
+
+article : https://www.vpncompare.co.uk/russia-blocks-vpn-services/
