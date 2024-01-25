@@ -7,7 +7,9 @@ type : vpn app
 [[Pango]]
 
 
-== Google play == 
+== Business Operations ==
+
+=== Google play ===
 
 Reviews : 1,580,000
 
