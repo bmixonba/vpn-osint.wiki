@@ -16,9 +16,13 @@ limits_on_content : 5 / 35
 
 violations_of_user_rights : 6 / 40
 
+=== Censorship === 
+
+==== VPNs ====
+
+===== Blocked VPNs =====
+
+
 == Media ==
-
-
-=== Blocked VPNs ===
 
 article : https://www.vpncompare.co.uk/russia-blocks-vpn-services/
