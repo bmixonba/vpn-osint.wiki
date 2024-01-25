@@ -28,6 +28,12 @@ website : https://www.vpncompare.co.uk/russia-blocks-vpn-services/
 
 "So, while it is clear that the number of available VPN services has already declined sharply and is likely to decrease still further in the weeks and months ahead, we can be optimistic that the best VPNs will remain accessible in Russia and continue to provide access to the free and open internet that many Russian citizens crave."
 
+website : https://vpngen.org/
+
+website : https://iedn.net/tempp/vpn-gen-en.pdf
+
+website : https://www.washingtonpost.com/technology/2022/03/04/russia-ukraine-internet-cogent-cutoff/
+
 ==== VPNs ====
 
 ===== Blocked VPNs =====
