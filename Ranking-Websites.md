@@ -23,3 +23,5 @@
 [[vpnlove]]
 
 [[top10vpn]]
+
+[[cybernews]]
