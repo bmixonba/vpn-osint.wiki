@@ -1,4 +1,10 @@
-== Google Play == 
+== Overview ==
+
+type : vpn app
+
+== Business Operations ==
+
+=== Google Play ===
 
 Downloads : 1,000,000
 
