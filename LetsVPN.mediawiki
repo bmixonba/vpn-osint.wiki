@@ -1,13 +1,12 @@
 == Overview ==
 
+type : vpn app
+
 website : https://letsvpn.world/
-
-=== Misc. ===
-
-https://www.interhelp.net/letsvpn-world/en/collections/1611781-%E4%B8%AD%E6%96%87%E5%B8%AE%E5%8A%A9
-
  
-== Google Play ==
+== Business Operations ==
+
+=== Google Play ===
 
 Reviews : 65,800
 
@@ -27,3 +26,7 @@ https://twitter.com/letsvpn
 == Email provider ==
 
 [[runbox]]
+
+=== Misc. ===
+
+https://www.interhelp.net/letsvpn-world/en/collections/1611781-%E4%B8%AD%E6%96%87%E5%B8%AE%E5%8A%A9
