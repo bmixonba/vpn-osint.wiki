@@ -24,6 +24,10 @@ website : https://technode.com/2019/04/01/google-vpn-ads-china/
 
 "Google has stopped promoting ads in China for two websites that review virtual private networks (VPNs), software that allows users to jump the Great Firewall and view censored sites."
 
+website : https://technode.com/2016/03/17/behind-scenes-heres-vpn/
+
+website : https://jsis.washington.edu/news/chinas-new-cybersecurity-regulations-analyzing-ban-vpn-services/
+
 ==== VPNs ====
 
 ===== Blocked VPNs =====
