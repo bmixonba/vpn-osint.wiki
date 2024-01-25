@@ -32,7 +32,7 @@ website : https://www.vpncompare.co.uk/russia-blocks-vpn-services/
 
 ===== Blocked VPNs =====
 
-===== Available VPNs ====
+===== Available VPNs =====
 
 [[Express VPN]]
 
