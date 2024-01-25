@@ -1,8 +1,13 @@
 == Overview ==
 
+type : vpn app
+
 Chinese VPN 
 
-http://nxw.so/
+website : http://nxw.so/
 
-== Twitter ==
+== Social media ==
+
+=== X ===
+
 https://twitter.com/1touch__vpn
