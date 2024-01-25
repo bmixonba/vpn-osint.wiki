@@ -1,10 +1,10 @@
 == Overview ==
 
-Chinese VPN
+type : vpn app
+
+country : Chinese VPN
 
 Website : https://yemao.life/app/t~yemao.html#/
-
-
 
 == Whois ==
 
@@ -14,6 +14,8 @@ Website : https://yemao.life/app/t~yemao.html#/
 
 IP : 45.88.195.128
 
-== X ==
+== Social Media ==
+
+=== X ===
 
 https://twitter.com/YeMaoVPN
