@@ -1,8 +1,15 @@
-== Google Play ==
+== Overview ==
+
+== Business Operations ==
+
+=== Google Play ===
 
 Contains Ads : True
+
 Reviews : 3,750,000
+
 Review Stars : 4.5
+
 Downloads : 100,000,000
 
 Developer : [[SuperSoftTech]]
@@ -14,5 +21,3 @@ Address : 15 Lower Kent Ridge Rd, Singapore
 Website : www.supervpn.best 
 
 The website URL points back to the google play app listing.
-
-
