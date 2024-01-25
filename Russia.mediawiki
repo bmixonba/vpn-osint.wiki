@@ -32,7 +32,18 @@ website : https://www.vpncompare.co.uk/russia-blocks-vpn-services/
 
 ===== Blocked VPNs =====
 
+===== Available VPNs ====
 
-== Media ==
+[[Express VPN]]
 
-article : https://www.vpncompare.co.uk/russia-blocks-vpn-services/
+[[Nord VPN]]
+
+[[CyberGhost VPN]]
+
+[[Surfshark]]
+
+[[VyprVPN]]
+
+[[ProtonVPN]]
+
+[[PIA]]
