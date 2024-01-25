@@ -34,12 +34,6 @@ website : https://iedn.net/tempp/vpn-gen-en.pdf
 
 website : https://www.washingtonpost.com/technology/2022/03/04/russia-ukraine-internet-cogent-cutoff/
 
-website : https://theins.ru/en/politics/265749
-
-website : https://drive.google.com/file/d/1-M7MPf__yimAd9arcjbqsGYh1C073UK3/view
-
-website : https://drive.google.com/file/d/1vkkO6nK0upP4eXNaKaSFeRriUKUszDFi/view
-
 ==== VPNs ====
 
 ===== Blocked VPNs =====
@@ -60,4 +54,24 @@ website : https://drive.google.com/file/d/1vkkO6nK0upP4eXNaKaSFeRriUKUszDFi/view
 
 [[PIA]][1]
 
+== Misc.
+
+=== Media ===
+
+website : https://www.rdp.ru/products/service-gateway-engine/url-filtering/
+
+website : https://www.vedomosti.ru/technology/articles/2020/03/19/825728-prodazhi-hraneniya
+
+website : https://www.cair.ru/produkty
+
+website : https://reestr.digital.gov.ru/reestr-pak/1807225/
+
+website : https://theins.ru/en/politics/265749
+
+website : https://drive.google.com/file/d/1-M7MPf__yimAd9arcjbqsGYh1C073UK3/view
+
+website : https://drive.google.com/file/d/1vkkO6nK0upP4eXNaKaSFeRriUKUszDFi/view
+
+
+== References == 
 [1] https://www.vpncompare.co.uk/russia-blocks-vpn-services/
