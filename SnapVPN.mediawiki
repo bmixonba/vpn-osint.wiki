@@ -16,6 +16,8 @@ review stars : 4.5
 
 downloads : 50,000,000
 
+developer : [[AUTUMN BREEZE PTE. LIMITED]]
+
 website : https://autumnbreeze.co/
 
 support email : snapvpn@autumnbreeze.co
@@ -35,3 +37,7 @@ Unity AD: https://unity3d.com/legal/privacy-policy
 Vungle: https://vungle.com/privacy
 
 Startapp: https://www.startapp.com/policy/services-website-privacy/
+
+=== Other ===
+
+[[Allen Yu]] is the Data Protection Officer ("DPO") for Autumn Breeze, having been appointed in 2018. If you are not in a position to engage with us by the above mentioned means, please contact DPO at DataPrivacyOfficer@lemonclove.net.
