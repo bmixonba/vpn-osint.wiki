@@ -2,9 +2,10 @@
 
 type : vpn app
 
-
 == Business Operations ==
+
 === Distribution ===
+
 ==== Google Play ====
 
 google_play_link : https://play.google.com/store/apps/details?id=free.vpn.unblock.proxy.vpnmonster&hl=en_US&gl=US
