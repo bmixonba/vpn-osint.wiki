@@ -39,3 +39,5 @@
 [[AUTUMN BREEZE PTE. LIMITED]]
 
 [[ATH Software]]
+
+[[Internet Shield VPN by VIPRE]]
