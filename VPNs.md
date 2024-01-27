@@ -63,3 +63,5 @@ TODO: Switch to semantic media wiki so we can just build the list dynamically ba
 [[Unlimited Free VPN Monster]]
 
 [[SnapVPN]]
+
+[[EasyVPN]]
