@@ -15,3 +15,7 @@ reviews : 134
 review stars : 4.1
 
 website : https://apps.apple.com/us/app/easyvpn/id1658248432
+
+===== Notes =====
+
+Privacy policy and website are inaccesible currently.
