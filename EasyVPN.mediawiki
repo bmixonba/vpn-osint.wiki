@@ -8,6 +8,8 @@ type : vpn app
 
 ==== Apple ====
 
+Developer : [[Vincentius Tech Sdn Bhd]]
+
 reviews : 134
 
 review stars : 4.1
