@@ -40,4 +40,4 @@
 
 [[ATH Software]]
 
-[[Internet Shield VPN by VIPRE]]
+[[Innovative Connecting]]
