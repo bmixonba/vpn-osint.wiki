@@ -11,6 +11,11 @@ country = China
 
 Zenlayer, Inc is an edge computing company with Chinese origins. It was founded by [[Joe Zhu]] in March of 2015.
 
+== Social Media ==
+=== X ===
+
+https://twitter.com/zenlayer
+
 == People == 
 
 [[David Xie]]
