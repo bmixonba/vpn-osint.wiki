@@ -1,5 +1,28 @@
 == Overview ==
 
+
+=== Distribution ===
+
+==== Google Play ====
+
+website : https://play.google.com/store/apps/details?id=com.ath.easyvpn&hl=en_US&gl=US
+
+reviews : 5,320
+
+review stars : 4.3
+
+downloads : 500,000
+
+developer : [[ATH Software]]
+
+privacy policy : https://vpnfastconnect.com/
+
+support email : admin@apptonghop.com
+
+address : Hanoi, Vietnam
+
+privacy policy : https://vpnfastconnect.com/privacy-policy.html
+
 privacy policy archive : https://web.archive.org/web/20220310022649/https://vpnfastconnect.com/privacy-policy.html
 
 privacy policy email : admin@apptonghop.com
