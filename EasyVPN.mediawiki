@@ -1,0 +1,15 @@
+== Overview ==
+
+type : vpn app
+
+== Business Operations ==
+
+=== Distribution ===
+
+==== Apple ====
+
+reviews : 134
+
+review stars : 4.1
+
+website : https://apps.apple.com/us/app/easyvpn/id1658248432
