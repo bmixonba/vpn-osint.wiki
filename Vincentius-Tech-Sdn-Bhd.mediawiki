@@ -6,6 +6,8 @@ website : https://iserversboost.com/app
 
 privacy policy : https://ps.iserversboost.com/privacy
 
+Address : Address: 2, Unit B-12-13, Megan Avenue, 12, Jalan Yap Kwan Seng, 50450 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia
+
 people : [[Allen Yu]]
 
 === Apple ===
