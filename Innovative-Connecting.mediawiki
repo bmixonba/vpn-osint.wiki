@@ -9,7 +9,7 @@ https://turbovpn.com/policy
 ==== Software ====
 
 
-[[Turbo VPN Secure VPN Proxy]]
+[[Turbo VPN - Secure VPN Proxy]]
 
 [[Turbo VPN Lite - VPN Proxy]]
 
