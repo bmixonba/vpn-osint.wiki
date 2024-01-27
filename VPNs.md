@@ -67,3 +67,5 @@ TODO: Switch to semantic media wiki so we can just build the list dynamically ba
 [[EasyVPN-a]]
 
 [[EasyVPN-b]]
+
+[[Internet Shield VPN by VIPRE]]
