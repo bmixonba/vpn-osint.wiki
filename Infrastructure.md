@@ -15,3 +15,5 @@
 [[Domains by Proxy]]
 
 [[Njalla]]
+
+[[China Telecom]]
