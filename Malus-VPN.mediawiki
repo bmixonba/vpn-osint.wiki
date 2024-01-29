@@ -31,6 +31,10 @@ privacy policy : https://getmalus.com/en/privacy
 
 == Social Media ==
 
+=== WeChat ===
+
+name : Malus加速器
+
 === X ===
 
 website : https://twitter.com/getmalus
@@ -56,3 +60,8 @@ email : hi@getmalus.com
 likes : 3200
 
 followers : 3,300
+
+
+== Infrastructure ==
+
+[[China Telecom]]
