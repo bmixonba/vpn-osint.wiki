@@ -69,6 +69,10 @@ likes : 3200
 
 followers : 3,300
 
+=== Weibo ===
+
+website : https://www.weibo.com/getmalus
+
 
 == Infrastructure ==
 
