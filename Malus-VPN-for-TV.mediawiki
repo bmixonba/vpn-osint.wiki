@@ -26,8 +26,7 @@ privacy policy : https://getmalus.com/en/privacy
 
 ==== Support ====
 
-"All Malus lines use China Telecom's CN2 network and dedicated lines to ensure service quality and provide users with more stable and low-latency connections."
-
+"All Malus lines use [[China Telecom]]'s CN2 network and dedicated lines to ensure service quality and provide users with more stable and low-latency connections."
 
 
 == Social Media ==
