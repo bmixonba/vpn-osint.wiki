@@ -29,9 +29,15 @@ whois 185.220.68.57
 
 [[Thunder VPN Fast, Safe VPN]]
 
-== People ==
 
-=== Founder/CEO ===
+== Misc. ==
+
+It appears that [[Signal Lab]] is a similar name to Signal Labs which is a different company. It cannot be confirmed, but it seems reasonable
+that this VPN developer attempted to impersonate a legitimate technology company.
+
+=== People ===
+
+==== Founder/CEO ====
 
 Name : Christopher Vella
 
