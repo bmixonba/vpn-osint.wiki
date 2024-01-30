@@ -24,6 +24,11 @@ privacy policy : https://thunder.free-signal.com/Terms%20of%20Service.html
 
 developer : [[Signal Lab]]
 
+==== Apple ====
+
+apple app website : https://apps.apple.com/us/app/thunder-vpn-vpn-fast-secure/id6450655901
+
+developer : [[Signal Lab]]
 == Website ==
 
 https://thunder.free-signal.com/
