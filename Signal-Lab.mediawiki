@@ -13,10 +13,9 @@ secure-vpn@free-signal.com
 
 1000 Fremont Ave. #1 Alhambra, CA 91803 US 
 
-
 ==== Domain Registrar ====
 
-Domains by Proxy
+[[Domains by Proxy]]
 
 ==== VPS ====
 
@@ -31,7 +30,9 @@ whois 185.220.68.57
 [[Thunder VPN Fast, Safe VPN]]
 
 == People ==
+
 === Founder/CEO ===
 
 Name : Christopher Vella
+
 Twitter : https://twitter.com/kharosx0
