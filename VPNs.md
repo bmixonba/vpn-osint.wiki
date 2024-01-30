@@ -72,4 +72,6 @@ TODO: Switch to semantic media wiki so we can just build the list dynamically ba
 
 [[SpeedVPN Secure VPN Proxy]]
 
+[[AirVPN Eddie Client GUI]]
+
 [[Air VPN]]
