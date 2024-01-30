@@ -36,9 +36,9 @@ http://www.gospeed.vip
 
 whois www.gospeed.vip
 
-Domain Name: gospeed.vip
-Registry Domain ID: D_01C489FC_586DC9CABA0A4CFCB42DDC6F6EFFCEAD_00000173DCF9D1FAVIP-GDREG
-Registrar WHOIS Server: whois.namecheap.com
+ Domain Name: gospeed.vip
+ Registry Domain ID: D_01C489FC_586DC9CABA0A4CFCB42DDC6F6EFFCEAD_00000173DCF9D1FAVIP-GDREG
+ Registrar WHOIS Server: whois.namecheap.com
 Registrar URL: http://www.namecheap.com
 Updated Date: 2023-07-02T22:20:35Z
 Creation Date: 2020-08-11T10:03:46Z
