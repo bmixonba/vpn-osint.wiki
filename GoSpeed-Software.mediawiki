@@ -1,3 +1,15 @@
 == Overview ==
 
 type: vpn developer
+
+== Website ==
+
+http://www.gospeed.vip
+
+=== Privacy policy ===
+
+http://www.gospeed.vip/privacy.html
+
+== Google play ==
+
+website : https://play.google.com/store/apps/developer?id=GoSpeed+Software&hl=en&gl=US
