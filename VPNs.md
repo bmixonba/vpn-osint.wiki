@@ -10,7 +10,7 @@ TODO: Switch to semantic media wiki so we can just build the list dynamically ba
 
 [[1.1.1.1+ WARP: Safer Internet]]
 
-[[VPN - Super Unlimited Proxy]]
+[[VPN Super Unlimited Proxy]]
 
 [[Turbo VPN - Secure VPN Proxy]]
 
