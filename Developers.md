@@ -16,6 +16,8 @@
 
 [[Stolitomson]]
 
+[[Tersys Group OÜ]]
+
 [[Vincentius Tech Sdn Bhd]]
 
 [[Signal Lab]]
