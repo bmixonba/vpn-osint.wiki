@@ -1,0 +1,21 @@
+== Overview ==
+
+type : vpn app
+
+=== Google play ===
+
+reviews : 52,500
+
+review stars : 4.4
+
+downloads : 1,000,000
+
+developer : [[Best Free VPN Proxy]]
+
+website : https://play.google.com/store/apps/details?id=org.geckonet.gecko
+
+support email : geckovpnservice@gmail.com
+
+address : Units 8 Floor 32 Skyway House South Block 4 Sham Mong Rd
+
+privacy policy : https://geckovpn.xyz/privacy.html 
