@@ -46,8 +46,6 @@ TODO: Switch to semantic media wiki so we can just build the list dynamically ba
 
 [[Thunder VPN Fast, Safe VPN]]
 
-[[Secure VPN - Safer Internet]]
-
 [[AstroVPN]]
 
 [[Free VPN Proxy]]
