@@ -89,3 +89,11 @@ TODO: Switch to semantic media wiki so we can just build the list dynamically ba
 [[VPN Point]]
 
 [[Speedtest VPN]]
+
+[[GeckoVPN Unlimited Proxy VPN]]
+
+[[Lantern]]
+
+[[Proton VPN]]
+
+[[RiseUp VPN]]
