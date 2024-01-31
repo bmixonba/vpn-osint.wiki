@@ -52,8 +52,6 @@ TODO: Switch to semantic media wiki so we can just build the list dynamically ba
 
 [[Signal Secure VPN]]
 
-[[Secure VPN - Safer Internet]]
-
 [[DevArt   VPN Proxy, Weather, Calculator & Recovery]]
 
 [[Trust.Zone]]
