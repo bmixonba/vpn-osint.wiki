@@ -87,3 +87,5 @@ TODO: Switch to semantic media wiki so we can just build the list dynamically ba
 [[SuperVPN Pro]]
 
 [[VPN Point]]
+
+[[Speedtest VPN]]
