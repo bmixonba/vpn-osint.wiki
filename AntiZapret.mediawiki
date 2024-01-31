@@ -1,0 +1,16 @@
+== Overview ==
+
+type : vpn app
+
+== Website ==
+
+website : https://antizapret.prostovpn.org/
+
+=== Google play ===
+
+website : https://play.google.com/store/apps/details?id=net.openvpn.openvpn
+
+
+== Misc. ==
+
+github : https://github.com/topics/antizapret
