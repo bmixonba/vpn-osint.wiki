@@ -1,0 +1,16 @@
+== Overview ==
+
+type : vpn app
+
+=== Google play ===
+
+google play website : https://play.google.com/store/apps/details?id=org.zwanoo.android.speedtest&hl=en
+
+developer : [[Ookla]]
+
+=== Apple ===
+
+apple website : https://apps.apple.com/us/app/speedtest-safe-vpn/id1514932939
+
+
+developer : [[DIGITAL HERO TOV]]
