@@ -97,3 +97,11 @@ TODO: Switch to semantic media wiki so we can just build the list dynamically ba
 [[Proton VPN]]
 
 [[RiseUp VPN]]
+
+[[AdGuard VPN]]
+
+[[Express VPN]]
+
+[[VPN Planet]]
+
+[[VPN Proxy Speed]]
