@@ -28,4 +28,6 @@ Welcome to the vpn-osint wiki! The goal of this project is to bring greater tran
 
 == [[Social Media]] ==
 
-== [[Misc.]] == 
+== [[Misc.]] ==  
+
+== [[Categories]] ==
