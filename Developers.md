@@ -48,6 +48,6 @@
 
 [[GoSpeed Software]]
 
-[[[Best Free VPN Proxy]]
+[[Best Free VPN Proxy]]
 
 [[Ziff Davis]]
