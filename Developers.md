@@ -16,7 +16,6 @@
 
 [[Stolitomson]]
 
-[[Private Network Labs LLC]]
 [[Tersys Group OÜ]]
 
 [[Vincentius Tech Sdn Bhd]]
@@ -52,3 +51,5 @@
 [[Best Free VPN Proxy]]
 
 [[Ziff Davis]]
+
+[[Private Network Labs LLC]]
