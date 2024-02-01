@@ -117,3 +117,5 @@ TODO: Switch to semantic media wiki so we can just build the list dynamically ba
 [[Hola VPN]]
 
 [[AntiZapret]]
+
+[[Free Browser]]
