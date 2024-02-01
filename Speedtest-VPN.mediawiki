@@ -14,3 +14,11 @@ apple website : https://apps.apple.com/us/app/speedtest-safe-vpn/id1514932939
 
 
 developer : [[DIGITAL HERO TOV]]
+
+== Censorship ==
+
+=== Iran ===
+
+whitelisted : https://github.com/net4people/bbs/issues/277
+
+== 
