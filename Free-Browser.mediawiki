@@ -2,6 +2,9 @@
 
 == Misc. ==
 
+
+Apparently no source code[1] and it needs analysis.
+
 === Censorship ===
 
 ==== Unblocked ====
@@ -9,3 +12,6 @@
 Works in [[Turkmenistan]]
 
 website : https://github.com/net4people/bbs/issues/278
+
+
+[1] https://github.com/net4people/bbs/issues/278
