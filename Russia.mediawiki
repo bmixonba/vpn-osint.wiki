@@ -29,13 +29,13 @@ telegram : https://t.me/rks_tech_talk/69
 ==== Media ====
 website : https://theins.ru/en/politics/265749
 
-"One way to bypass those “dumb” blockings was to constantly change the IP addresses the service connected to, a tactic successfully employed by Proton, Red Shield, and other applications, allowing them to resume functioning. Some VPN services, typically less popular and not in the focus of Roskomnadzor, continued to operate uninterrupted."
+"One way to bypass those “dumb” blockings was to constantly change the IP addresses the service connected to, a tactic successfully employed by [[Proton VPN]], [[RedShield]], and other applications, allowing them to resume functioning. Some VPN services, typically less popular and not in the focus of [[Roskomnadzor]], continued to operate uninterrupted."
 
 website : https://www.vpncompare.co.uk/russia-blocks-vpn-services/
 
 "An in-depth report published by TheIns.ru has detailed how this system is working, its costs, and which companies are involved in it. TorrentFreak has outlined some of the details of this report."
 
-"So, while it is clear that the number of available VPN services has already declined sharply and is likely to decrease still further in the weeks and months ahead, we can be optimistic that the best VPNs will remain accessible in Russia and continue to provide access to the free and open internet that many Russian citizens crave."
+"So, while it is clear that the number of available VPN services has already declined sharply and is likely to decrease still further in the weeks and months ahead, we can be optimistic that the best VPNs will remain accessible in [[Russia]] and continue to provide access to the free and open internet that many Russian citizens crave."
 
 website : https://vpngen.org/
 
@@ -109,6 +109,9 @@ website : https://www.washingtonpost.com/technology/2022/03/04/russia-ukraine-in
 
 [[PIA]][1]
 
+[[Tunnelbear]]
+
+[[RedShield]]
 == Misc. ==
 
 === Media ===
