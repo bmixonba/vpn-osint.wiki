@@ -12,3 +12,9 @@ type : vpn app
 google play website : https://play.google.com/store/apps/details?id=com.redshieldvpn.app
 
 developer : [[Private Network Labs LLC]]
+
+== Censorship ==
+
+=== Blocked ===
+
+[[Russia]]
