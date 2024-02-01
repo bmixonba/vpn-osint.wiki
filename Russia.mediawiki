@@ -16,6 +16,15 @@ limits_on_content : 5 / 35
 
 violations_of_user_rights : 6 / 40
 
+== Censorship Organizations ==
+
+=== Roskomnadzor ===
+
+==== Social Media ====
+
+telegram : https://t.me/rks_tech_talk/69
+
+
 === Censorship === 
 ==== Media ====
 website : https://theins.ru/en/politics/265749
