@@ -7,4 +7,6 @@
 
 website : https://lowendbox.com/wp-content/uploads/2023/11/Tkmvpn.pdf
 
+website : https://github.com/net4people/bbs/issues/278
+
 Discusses Turkmen censorship but does not focus on VPNs. Does discuss HTTP, HTTPS, and TLS.
