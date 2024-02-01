@@ -119,3 +119,7 @@ TODO: Switch to semantic media wiki so we can just build the list dynamically ba
 [[AntiZapret]]
 
 [[Free Browser]]
+
+[[PureVPN]]
+
+[[Ivacy]]
