@@ -41,15 +41,60 @@ website : https://www.washingtonpost.com/technology/2022/03/04/russia-ukraine-in
 ===== Available VPNs =====
 
 [[Opera VPN]][2]
-[[Express VPN]][1]
+
+[[VyprVPN]][1][2]
+
+[[Hola!VPN]]
+
+[[Express VPN]][1][2]
+
+[[PrivateTunnel]][2]
+
+[[KeepSolid VPN Unlimited]][2]
 
 [[Nord VPN]][1]
+
+[[GetContact]][2]
+
+[[NumBuster]][2]
+
+[[Psiphon]][2]
+
+[[Turbo VPN]][2]
+
+[[SuperVPN Free VPN Client]][2]
+
+[[Hotspot Shield Free VPN]][2]
+
+[[Hola Free VPN Proxy]][2]
+
+[[Snap Master VPN]][2]
+
+[[Betternet WiFi Прокси]][2]
+
+[[Lantern]][2]
+
+[[X-VPN]][2]
+
+[[1.1.1.1+ WARP: Safer Internet]][2]
+
+[[Speedify VPN]][2]
+
+[[IPVanish VPN]][2]
+
+[[Tachyon VPN]][2]
+
+[[HideMyAss]][2]
+
+[[TorGuard]][2]
+
+[[Krot.io]][2]
+
+[[Trust.Zone]][2]
 
 [[CyberGhost VPN]][1]
 
 [[Surfshark]][1]
-
-[[VyprVPN]][1][2]
 
 [[ProtonVPN]][1]
 
