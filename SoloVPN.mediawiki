@@ -1,0 +1,30 @@
+== Overview ==
+
+type : vpn app
+
+website : solovpn.co
+
+website : https://www.solo-vpn.com/
+
+== Business Operations ==
+
+=== Distribution ===
+
+==== Google play ====
+
+google play website : https://play.google.com/store/apps/details?id=com.solovpn.fastsupernet.connect.ultimateproxies&hl=en_US&gl=US
+ 
+developer : [[WEAVER HNQ]]
+
+privacy policy : https://solovpn.easy4u.co/terms.html
+
+===== Privacy Policy =====
+
+email : solovpn.co@gmail.com
+
+==== Apple ====
+
+apple website : https://apps.apple.com/us/app/signal-secure-vpn-solo-vpn/id1439297761?mt=8
+
+developer : [[Innovative Connecting]]
+
