@@ -13,7 +13,7 @@ website : https://www.solo-vpn.com/
 ==== Google play ====
 
 google play website : https://play.google.com/store/apps/details?id=com.solovpn.fastsupernet.connect.ultimateproxies&hl=en_US&gl=US
- 
+
 developer : [[WEAVER HNQ]]
 
 privacy policy : https://solovpn.easy4u.co/terms.html
