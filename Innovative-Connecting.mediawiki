@@ -19,6 +19,8 @@ https://turbovpn.com/policy
 
 [[SnapVPN]]
 
+[[SoloVPN]]
+
 == Affiliations ==
 
 === Developers ===
