@@ -24,8 +24,6 @@ TODO: Switch to semantic media wiki so we can just build the list dynamically ba
 
 [[Bestline net - Proxy&Secure]]
 
-[[Ciao Proxy Pro - Safe Internet]]
-
 [[Cookie]]
 
 [[Ciao Proxy Pro]]
