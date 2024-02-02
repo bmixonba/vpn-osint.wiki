@@ -10,6 +10,8 @@ type : vpn app
 
 google play website : https://play.google.com/store/apps/details?id=com.free.unblock.melon.vpn&hl=en_US&gl=US
 
+developer : [[CookieDevs]]
+
 reviews : 8,480
 
 review stars : 3.6
@@ -25,3 +27,22 @@ privacy policy : https://cookie.cookiedevs.com/privacy-policy
 == Website ==
 
 Website has only the text "hello man".
+
+
+
+
+== Website ==
+
+website : https://cookiedevs.com/
+
+=== Privacy Policy ===
+
+==== Ad Libraries ====
+
+[Google Play Services](https://www.google.com/policies/privacy/)
+
+[AdMob](https://support.google.com/admob/answer/6128543?hl=en)
+
+[Google Analytics for Firebase](https://firebase.google.com/policies/analytics)
+
+[Firebase Crashlytics](https://firebase.google.com/support/privacy/)
