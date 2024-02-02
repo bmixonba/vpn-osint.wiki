@@ -24,10 +24,23 @@ support email : contact@cookiedevs.com
 
 privacy policy : https://cookie.cookiedevs.com/privacy-policy
 
-
 == Website ==
 
 website : https://cookiedevs.com/
+
+Notes : Website has only the text "hello man".
+
+=== Domain ===
+
+Url : cookiedevs.com
+
+IP : 34.117.218.242
+
+IP Owner : Google
+
+=== Privacy Polcy === 
+
+References actually developer : True
 
 === Privacy Policy ===
 
