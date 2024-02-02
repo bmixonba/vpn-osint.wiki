@@ -4,4 +4,12 @@ URL : cookiedevs.com
 
 There is a legitimate android app developer named CookieDevs whose website is cookiedev.com.
 
-This developer appears to be impersonating a legitimate developer.
+This developer appears to be impersonating a legitimate developer
+
+== Products ==
+
+[[Cookie]] 
+
+[[Ciao Proxy Pro]]
+
+[[Ciao Proxy]]
