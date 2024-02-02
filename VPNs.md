@@ -125,3 +125,5 @@ TODO: Switch to semantic media wiki so we can just build the list dynamically ba
 [[Ivacy]]
 
 [[Lethean VPN]]
+
+[[HTTP FenixVPN]]
