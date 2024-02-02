@@ -10,6 +10,8 @@ type : vpn app
 
 google play website : https://play.google.com/store/apps/details?id=com.cookiedevs.ciao.android.pro&hl=en_US&gl=US
 
+developer : [[CookieDevs]]
+
 reviews : 3,340
 
 review stars : 3.5
