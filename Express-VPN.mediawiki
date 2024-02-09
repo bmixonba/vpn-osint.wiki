@@ -1,0 +1,14 @@
+== Overview ==
+
+type : vpn app
+
+== Business Operations ==
+
+== Security ==
+
+=== DNS Leaks ===
+
+1. 1% of Express VPN Windows users exprience DNS leaks to their ISPs[1].
+
+
+[1]. https://restoreprivacy.com/dns-requests-of-1-of-expressvpn-windows-users-leaked-to-isps/
