@@ -37,3 +37,5 @@
 [[comparemyvpn]]
 
 [[safetydetectives]]
+
+[[restoreprivacy]]
