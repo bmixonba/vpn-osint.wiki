@@ -1,5 +1,7 @@
 TODO: Switch to semantic media wiki so we can just build the list dynamically based on objects that have a type of vpn app.
 
+[[botchanger]]
+
 [[Mullvad]]
 
 [[VPN Proxy Master]]
